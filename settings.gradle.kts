@@ -1,0 +1,1 @@
+rootProject.name = "IDS_Subscription_Service"
